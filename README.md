@@ -22,3 +22,7 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+#############################################################################################################################
+* Action Text sanitization has been manually verified:
+
+Malicious script is blocked: Inserting <script>alert(1)</script> into the Trix editor does not trigger any alert on the appointment page.
