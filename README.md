@@ -28,6 +28,9 @@ bundle install
 bin/rails db:setup
 bin/rails server
 
+System dependency: libvips
+$ sudo apt install libvips
+
 * Action Text sanitization has been manually verified:
 
 Malicious script is blocked: Inserting <script>alert(1)</script> into the Trix editor does not trigger any alert on the appointment page.
